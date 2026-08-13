@@ -1,0 +1,71 @@
+{
+  "pipeline": {
+    "analysis": {
+      "detected_teeth": [14, 15, 18],
+      "confidence": 0.92
+    },
+    "plan": {
+      "procedures": [
+        {
+          "tooth": 14,
+          "surface": "O",
+          "surface_confidence": 0.88,
+          "condition": "Fracture",
+          "code": "D2750",
+          "fee": 1200,
+          "insurance_pay": 600,
+          "patient_pay": 600,
+          "priority_score": 9.2,
+          "category": "Crown",
+          "validation_flags": ["High priority"]
+        },
+        {
+          "tooth": 15,
+          "surface": "M",
+          "surface_confidence": 0.83,
+          "condition": "Caries",
+          "code": "D2392",
+          "fee": 250,
+          "insurance_pay": 200,
+          "patient_pay": 50,
+          "priority_score": 7.5,
+          "category": "Restorative",
+          "validation_flags": []
+        }
+      ],
+      "category_summary": {
+        "Restorative": 1,
+        "Crown": 1
+      },
+      "priority_summary": {
+        "High": 1,
+        "Medium": 1,
+        "Low": 0
+      },
+      "narrative": "Tooth 14 shows a fracture requiring a crown. Tooth 15 has mesial caries requiring a composite restoration."
+    }
+  },
+  "pms_export": {
+    "OpenDental": {
+      "format": "OpenDental",
+      "procedures": [
+        {
+          "tooth": 14,
+          "code": "D2750",
+          "surface": "O",
+          "fee": 1200,
+          "description": "Fracture",
+          "category": "Crown"
+        },
+        {
+          "tooth": 15,
+          "code": "D2392",
+          "surface": "M",
+          "fee": 250,
+          "description": "Caries",
+          "category": "Restorative"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "format": "OpenDental",
+  "procedures": [
+    {
+      "tooth": 14,
+      "code": "D2750",
+      "surface": "O",
+      "fee": 1200,
+      "description": "Fracture",
+      "category": "Crown"
+    },
+    {
+      "tooth": 15,
+      "code": "D2392",
+      "surface": "M",
+      "fee": 250,
+      "description": "Caries",
+      "category": "Restorative"
+    }
+  ]
+}
